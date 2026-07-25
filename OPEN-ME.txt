@@ -1,0 +1,1 @@
+Open index.html. These pages include their own styling and logo, so they work even when opened directly from the ZIP. For normal use, Extract All first, then open index.html.
